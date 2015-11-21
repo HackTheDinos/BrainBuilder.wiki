@@ -2,7 +2,7 @@ From what I've read online, we have a few choices to isolate the brain (feel fre
 
 ## Possible Approaches 
 * Thresholding (Very Naive. Good Benchmark)
-* Canny Edge Detection + Morphological "Fill in" (Subject to discontinuous boundaries)
+* Canny Edge Detection + Morphological "Fill in" (Subject to discontinuous boundaries. The canny edge detector tries to connect its edges through "Hysteresis thresholding", but this sometimes fails.)
 * Sobel Filter + Markers + Watershed Transform (Seems like the best option so far -- without empirical validation)
 * Histogram-Based segmentation -- what amounts to "Bump hunting" and cutting on modes
 
