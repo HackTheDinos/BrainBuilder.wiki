@@ -1,6 +1,6 @@
 From what I've read online, we have a few choices to isolate the brain:
 
-Possible Pipeline# 
+## Possible Pipelines
 * Thresholding
 * Canny Edge Detection + Morphological "Fill in"
 * Sobel Filter + Markers + Watershed Transform
