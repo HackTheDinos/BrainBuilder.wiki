@@ -11,3 +11,4 @@ Preprocessing we might want to think about:
 
 * Denoising
 * Smoothing with a Gaussian or "Disk Median"
+* morphological opening
