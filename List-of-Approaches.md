@@ -1,9 +1,0 @@
-From what I've read online, we have a few choices to isolate the brain:
-
-* Thresholding
-* Canny Edge Detection + Morphological "Fill in"
-* Sobel Filter + Markers + Watershed Transform
-
-There seem to be many choices of filters that will pick out edges. Both Sobel and Canny use a convolution with a kernel which essentially calculates derivatives of gray scale values in the 8 cardinal directions. 
-
-Preprocessing we might want to think about:
