@@ -7,8 +7,8 @@ From what I've read online, we have a few choices to isolate the brain (feel fre
 
 There are many choices of filters that will pick out edges. Both Sobel and Canny use a convolution kernel which essentially calculates derivatives of gray scale values in the 8 cardinal directions. 
 
-Preprocessing we might want to think about:
+We might want to think about:
 
+## Preprocessing
 * Denoising
 * Smoothing with a Gaussian or "Disk Median"
-* morphological opening
