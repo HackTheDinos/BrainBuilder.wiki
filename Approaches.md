@@ -1,6 +1,6 @@
 From what I've read online, we have a few choices to isolate the brain (feel free to add to this list)
 
-## Possible Approaches to the Brain Building Problem
+## Possible Approaches 
 * Thresholding
 * Canny Edge Detection + Morphological "Fill in"
 * Sobel Filter + Markers + Watershed Transform
