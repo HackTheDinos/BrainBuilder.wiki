@@ -12,3 +12,4 @@ We might want to think about:
 ## Preprocessing
 * Denoising
 * Smoothing with a Gaussian or "Disk Median"
+* Morphological Opening and Closing to get rid of scattered members in contiguous regions
